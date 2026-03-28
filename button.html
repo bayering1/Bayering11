@@ -1,0 +1,25 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Benim Sitem</title>
+</head>
+<body>
+
+  <h1>hediyem olsun</h1>
+  <p>bedava anime femboyu için tıkla</p>
+
+  <!-- Buton -->
+  <button onclick="gosterFoto()">Fotoğrafı Göster!</button>
+
+  <!-- Fotoğraf buraya gelecek -->
+  <div id="resimAlani"></div>
+
+  <script>
+    function gosterFoto() {
+      let foto = "https://i.pinimg.com/736x/69/89/3a/69893acc9c0330a752fa89c3bb252dc6.jpg"; // Buraya fotoğraf URL’sini koyacaksın
+      document.getElementById("resimAlani").innerHTML = '<img src="' + foto + '" width="300">';
+    }
+  </script>
+
+</body>
+</html>
